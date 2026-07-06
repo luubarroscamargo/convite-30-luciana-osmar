@@ -1,0 +1,2 @@
+const t=document.getElementById('typing');let i=0,s='Luciana acabou de entrar...';(function w(){if(i<s.length){t.textContent+=s[i++];setTimeout(w,90)}})();
+document.getElementById('formulario').addEventListener('submit',async e=>{e.preventDefault();alert('Substitua a URL do Apps Script no script.js antes de publicar.');});
